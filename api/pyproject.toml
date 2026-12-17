@@ -1,0 +1,6 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+# Como el archivo "recurrence" está una carpeta más arriba, con esto el test sabe que debe buscar
+# desde el folder api
